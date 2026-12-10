@@ -1,0 +1,97 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.hypermedea",
+    "module": "hypermedea",
+    "version": "0.5.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "hypermedea-0.5.1.jar",
+          "url": "hypermedea-0.5.1.jar",
+          "size": 123545,
+          "sha512": "849a780c297a43a02eb866746bf589505da4f41025f32bed303d15e440309886963a85116bbbee64e1eef8273b84ec786b7861cd6733835ee7225b51af789d7f",
+          "sha256": "2f275cfbca74cbb2c43dcf642972a940ad47d252ad76e4e66736b7e1b4e76f0c",
+          "sha1": "5c0fc6f4548d665319a41ad392409ba8352e2477",
+          "md5": "f7696352122dc9d9c76b0b03820df4de"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.apache.jena",
+          "module": "jena-core",
+          "version": {
+            "requires": "3.16.0"
+          }
+        },
+        {
+          "group": "org.apache.jena",
+          "module": "jena-arq",
+          "version": {
+            "requires": "3.16.0"
+          }
+        },
+        {
+          "group": "org.apache.jena",
+          "module": "jena-iri",
+          "version": {
+            "requires": "3.16.0"
+          }
+        },
+        {
+          "group": "org.jsoup",
+          "module": "jsoup",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "org.apache.httpcomponents.client5",
+          "module": "httpclient5",
+          "version": {
+            "requires": "5.2.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "hypermedea-0.5.1.jar",
+          "url": "hypermedea-0.5.1.jar",
+          "size": 123545,
+          "sha512": "849a780c297a43a02eb866746bf589505da4f41025f32bed303d15e440309886963a85116bbbee64e1eef8273b84ec786b7861cd6733835ee7225b51af789d7f",
+          "sha256": "2f275cfbca74cbb2c43dcf642972a940ad47d252ad76e4e66736b7e1b4e76f0c",
+          "sha1": "5c0fc6f4548d665319a41ad392409ba8352e2477",
+          "md5": "f7696352122dc9d9c76b0b03820df4de"
+        }
+      ]
+    }
+  ]
+}
